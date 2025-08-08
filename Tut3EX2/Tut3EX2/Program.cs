@@ -6,9 +6,9 @@ class Customer
     public string Email { get; set; }
     public Customer(int id, string name, string email)
     {
-        Id = id;
-        Name = name;
-        Email = email;
+        id = Id;
+        name = Name;
+        email = Email;
     }
 
 }
@@ -29,4 +29,5 @@ class Program
         Console.WriteLine("Name:" + cust2.Name);
         Console.WriteLine("Email:" + cust2.Email);
     }
+
 }
