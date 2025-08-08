@@ -1,0 +1,14 @@
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.AssemblyInfoInputs.cache
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.AssemblyInfo.cs
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.csproj.CoreCompileInputs.cache
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\bin\Debug\net8.0\Tut3EX2.exe
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\bin\Debug\net8.0\Tut3EX2.deps.json
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\bin\Debug\net8.0\Tut3EX2.runtimeconfig.json
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\bin\Debug\net8.0\Tut3EX2.dll
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\bin\Debug\net8.0\Tut3EX2.pdb
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.dll
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\refint\Tut3EX2.dll
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.pdb
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\Tut3EX2.genruntimeconfig.cache
+C:\Users\uzsan\source\repos\Tut3EX2\Tut3EX2\obj\Debug\net8.0\ref\Tut3EX2.dll
